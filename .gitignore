@@ -1,0 +1,11 @@
+.venv/
+.dlt/
+.env
+.env.*
+!.env.example
+data/raw/
+*.duckdb
+*.duckdb.wal
+__pycache__/
+.pytest_cache/
+scratch/
